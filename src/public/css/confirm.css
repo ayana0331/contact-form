@@ -1,0 +1,110 @@
+body {
+    font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+    background-color: #fff;
+    color: #9b8b7d;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 20px 40px;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__logo {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    color: #8c7b6b;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.confirm__heading h2 {
+    font-family: 'Georgia', serif;
+    font-size: 24px;
+    font-weight: lighter;
+    color: #8c7b6b;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.confirm-table {
+    margin-bottom: 30px;
+}
+
+.confirm-table__inner {
+    width: 60%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.confirm-table__header {
+    width: 30%;
+    background-color: #b6a290;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 40px;
+    text-align: left;
+    font-weight: normal;
+    color: #f5f2f2;
+    font-family: "Enriqueta", serif;
+    border: 2px solid rgba(244, 243, 243, 0.2);
+}
+
+.confirm-table__text {
+    width: 70%;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 30px;
+    text-align: left;
+    border: 2px solid rgba(183, 183, 183, 0.2);
+    color: #8c7b6b;
+    font-family: "Enriqueta", serif;
+    font-weight: lighter;
+}
+
+.confirm-table__row:last-of-type th,
+.confirm-table__row:last-of-type td {
+    height: 100px;
+}
+
+input {
+    border: none;
+    background-color: transparent;
+    width: 100%;
+}
+
+.form__button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form__button-submit {
+    padding: 7px 35px;
+    font-size: 1em;
+    border: none;
+    cursor: pointer;
+    background-color: #8c7b6b;
+    color: #fff;
+}
+
+.form__button-edit {
+    display: inline-block;
+    padding: 10px 30px;
+    font-size: 1em;
+    color: #555;
+    margin-left: 20px;
+}

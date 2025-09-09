@@ -1,0 +1,193 @@
+body {
+    font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+    background-color: #fff;
+    color: #9b8b7d;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 20px 40px;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header__logo {
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    color: #8c7b6b;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contact-form__heading h2 {
+    font-family: 'Georgia', serif;
+    font-size: 24px;
+    font-weight: lighter;
+    color: #8c7b6b;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.form__group {
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto;
+}
+
+.form__group-title {
+    width: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.form__label--item {
+    color: #8c7b6b;
+}
+
+.form__label--required {
+    color: #d9534f;
+    font-size: 0.8em;
+    margin-left: 5px;
+}
+
+.form__group-content {
+    width: 70%;
+}
+
+.form__input--text input,
+.form__input--select,
+.form__input--textarea textarea {
+    width: 100%;
+    padding: 10px 15px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+    font-size: 10px;
+}
+
+.form__input--text input,
+.form__input--select {
+    display: inline-block;
+    width: calc(50% - 5px);
+    padding-left: 20px;
+    border: none;
+    background: #f7f5f5;
+    font-family: "Enriqueta", serif;
+    font-size: 10px;
+}
+
+.form__input--text input[name="email"],
+.form__input--text input[name="address"],
+.form__input--text input[name="building"] {
+    width: 100%;
+}
+
+
+.form__input--text input[name="tel1"],
+.form__input--text input[name="tel2"],
+.form__input--text input[name="tel3"] {
+    width: 31%;
+    padding: 10px 20px;
+    text-align: center;
+}
+
+.form__input--text input::placeholder,
+.form__input--textarea textarea::placeholder {
+    color: #aaa;
+}
+
+.form__input--radio input {
+    margin-right: 5px;
+}
+
+.form__input--radio label {
+    margin-right: 15px;
+}
+
+.form__input--radio input[type="radio"] {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 1px solid #8c7b6b;
+    border-radius: 50%;
+    outline: none;
+    position: relative;
+}
+
+.form__input--radio input[type="radio"]:checked {
+    background-color: #8c7b6b;
+}
+
+.form__input--radio input[type="radio"]:checked::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background-color: #8c7b6b;
+    border-radius: 50%;
+}
+
+.form__input--select {
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="%23ccc" d="M4 6l4 4 4-4z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    color: #aaa;
+}
+
+.form__input--select::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 6px 6px 0 6px;
+    border-color: #999 transparent transparent transparent;
+    pointer-events: none;
+}
+
+.form__input--textarea textarea {
+    height: 100px;
+    border: none;
+    font-family: "Enriqueta", serif;
+}
+
+.form__button-submit {
+    display: block;
+    margin: 50px auto 20px auto;
+    padding: 7px 35px;
+    font-size: 15px;
+    background-color: #8c7b6b;
+    color: #fff;
+    border: none;
+}
+
+.form__error {
+    margin: 3px 0;
+    color: #d9534f;
+    font-size: 12px;
+}

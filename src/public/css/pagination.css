@@ -1,0 +1,49 @@
+.custom-pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+    margin-top: 20px;
+    font-family: "Enriqueta", serif;
+}
+
+.custom-pagination li {
+    display: inline-block;
+}
+
+.custom-pagination li a {
+    display: block;
+    padding: 8px 14px;
+    background-color: #fff;
+    color: #8c7b6b;
+    text-decoration: none;
+    border: 1px solid #8c7b6b;
+    transition: all 0.2s;
+    margin-left: -1px;
+}
+
+.custom-pagination li.active a {
+    background-color: #8c7b6b;
+    color: #fff;
+    border-color: #8c7b6b;
+}
+
+.custom-pagination li a:hover {
+    background-color: #8c7b6b;
+    color: #fff;
+}
+
+.custom-pagination li.disabled a {
+    opacity: 0.5;
+    pointer-events: none;
+    background-color: #f9f9f9;
+}
+
+.custom-pagination li:first-child a {
+    border-radius: 6px 0 0 6px;
+    margin-left: 0;
+}
+
+.custom-pagination li:last-child a {
+    border-radius: 0 6px 6px 0;
+}
