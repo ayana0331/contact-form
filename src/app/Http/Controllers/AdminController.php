@@ -16,7 +16,8 @@ class AdminController extends Controller
             $query->where(function ($q) use ($keyword) {
                 $q->where('first_name', 'like', "%{$keyword}%")
                     ->orWhere('last_name', 'like', "%{$keyword}%")
-                    ->orWhereRaw("CONCAT(first_name, ' ', last_name) like ?", ["%{$keyword}%"]);
+                    ->orWhereRaw("CONCAT(first_name, ' ', last_name) like ?", ["%{$keyword}%"])
+                    ->orWhere('email', 'like', "%{$keyword}%");
             });
         }
 
@@ -25,9 +26,8 @@ class AdminController extends Controller
         }
 
         if ($request->filled('gender') && $request->gender !== '') {
-            $genderMap = ['男性' => 1, '女性' => 2, 'その他' => 3];
-            if (isset($genderMap[$request->gender])) {
-                $query->where('gender', $genderMap[$request->gender]);
+            if ($request->gender !== 'all') {
+                $query->where('gender', $request->gender);
             }
         }
 
@@ -64,9 +64,8 @@ class AdminController extends Controller
         }
 
         if ($request->filled('gender') && $request->gender !== '') {
-            $genderMap = ['男性' => 1, '女性' => 2, 'その他' => 3];
-            if (isset($genderMap[$request->gender])) {
-                $query->where('gender', $genderMap[$request->gender]);
+            if ($request->gender !== 'all') {
+                $query->where('gender', $request->gender);
             }
         }
 
