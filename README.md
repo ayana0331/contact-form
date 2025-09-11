@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # contact-form
 =======
 # お問合せフォーム
@@ -11,7 +10,6 @@ docker-compose up -d --build
 
 # PHP コンテナで依存関係インストール
 docker-compose exec php composer install
-docker-compose exec php npm install
 
 # 環境ファイルをコピー
 cp src/.env.example src/.env
@@ -22,6 +20,13 @@ docker-compose exec php php artisan key:generate
 # マイグレーション & シーディング
 docker-compose exec php php artisan migrate --seed
 ```
+
+## ダミーデータ（テスト用）
+ログイン動作確認用に以下のダミーデータを使用できます。
+
+- 名前: 山田 太郎
+- メール: test@example.com
+- パスワード: coachtech1106
 
 ## 使用技術(実行環境)
 • PHP 8.2
